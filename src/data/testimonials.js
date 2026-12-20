@@ -22,7 +22,7 @@ export const TESTIMONIALS = [
   {
     quote:
       "Not only is Hridoy technically brilliant, but he's also a fantastic communicator and team player. He elevated everyone around him.",
-    author: "Sharif Hossain",
-    role: "CEO, RevEnComm",
+    author: "Jianul Hossain Jakok",
+    role: "General Manager, Reve Systems",
   },
 ];
